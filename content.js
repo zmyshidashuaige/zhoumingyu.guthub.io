@@ -17,7 +17,6 @@ const portfolio = {
   about: "我正在系统学习 Python 数据采集与自动化。每个项目都从一个具体问题出发，完成从抓取、清洗到可视化展示的完整流程。",
   skills: ["Python", "Requests", "Beautiful Soup", "Selenium", "Pandas", "SQL"],
   projects: [
-      { category: "creative", number: "00", title: "对开阳老师的一些话", description: "谢谢开阳老师两个月来的教学和陪伴", tags: ["感谢", "老登", "再会"], link: "Portfolio/thankyou_kaoyang.html", accent: "blue", bgImage: "Portfolio/bgimgs/kaoyang_cover.png" },
     { category: "analysis", number: "01", title: "闲鱼显卡价格趋势", description: "多月份闲鱼显卡商品数据可视化看板，呈现各品牌价格走势、在售数量与市场热度对比。", tags: ["ECharts", "Data Viz", "价格分析"], link: "Portfolio/价格趋势.html", accent: "blue", bgImage: "Portfolio/bgimgs/显卡价格趋势.png" },
     { category: "analysis", number: "02", title: "程序员私活数据分析大屏", description: "接单平台数据可视化大屏，实时展示项目类型分布、报价趋势与技术栈热度排行。", tags: ["ECharts", "Dashboard", "Data Viz"], link: "Portfolio/index.html", accent: "cyan", bgImage: "Portfolio/bgimgs/程序员私活数据大屏.png" },
     { category: "crawler", number: "03", title: "采集小红书笔记", description: "采集小红书内容，制作高保真小红书风格笔记页面，支持瀑布流布局、图片卡片预览和发现页浏览体验。", tags: ["python", "xpath", "requests"], link: "Portfolio/模拟小红书笔记.html", accent: "coral", bgImage: "Portfolio/bgimgs/小红书笔记.png" },
